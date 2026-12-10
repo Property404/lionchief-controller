@@ -21,6 +21,8 @@ def ramp(start_speed, end_speed):
 
 
 while True:
+    # Fire hazard
+    chief.set_smoke(False)
     # Let the conductor say something
     chief.speak()
     # Have to give adequate to speak, otherwise horn

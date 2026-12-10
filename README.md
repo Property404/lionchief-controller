@@ -58,6 +58,8 @@ Tested with Python 3.9. Not expected to work outside Linux
 `pygatt`  
 `pybluez`  
 
+As of Fedora 45, needed packages are: `gatttool` and `bluez-deprecated`
+
 ## Helpful Links for Future Projects
 
 [The Practical Guide to Hacking BLE](https://blog.attify.com/the-practical-guide-to-hacking-bluetooth-low-energy/)  
